@@ -1,0 +1,78 @@
+
+img {
+    height: 600px;
+    display: flex;
+     border-radius: 8px;
+}
+
+h2{
+    text-align: center;
+    font-size: 63px;
+}
+
+h1 {
+    font-size: 55px;
+    text-align: center;
+
+}
+
+a {
+    font-size: 37px;
+
+}
+
+header li.link-agronomia a{
+    color: red;
+}
+
+header, #Porque_Agronomia {
+ 
+    padding: 20px 0;
+}
+
+.conteiner, 
+.conteiner2{
+    display: flex;
+align-items: center;
+gap: 20px;
+}
+h3{
+    font-size: 35px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+       background-color: #2e7d32;
+}
+
+header h1 {
+    margin: 0;
+    padding: 0;
+}
+
+#formulario {
+    width: 500px;         
+    min-height: 300px;   
+    padding: 20px;        
+    background: #fff;
+    margin: 20px 0 20px 20px;
+    border: 1px solid #000;
+}
+
+#formulario h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#formulario input, 
+#formulario button {
+    padding: 5px;
+    font-size: 14px;
+}
